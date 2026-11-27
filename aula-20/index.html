@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alunos, Notas e Status</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 2rem; }
+        table { border-collapse: collapse; min-width: 420px; }
+        th, td { border: 1px solid #ccc; padding: 8px 14px; }
+        th { background: #f0f0f0; }
+        td.nota { text-align: right; }
+        .Aprovado { color: green; font-weight: bold; }
+        .Reprovado { color: red; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Alunos</h1>
+    <table>
+        <thead>
+            <tr><th>Aluno</th><th>Nota</th><th>Status</th></tr>
+        </thead>
+        <tbody id="tabela-alunos"></tbody>
+    </table>
+
+    <!-- Versão 1: status calculado no JavaScript -->
+    <!-- <script src="js/app_v1.js"></script> -->
+
+    <!-- Versão final: status vindo do PHP -->
+    <script src="js/app.js"></script>
+</body>
+</html>
